@@ -23,6 +23,10 @@
 - [Shell Sock](https://shellshock.io/)
 - [Zombsroyal](https://zombsroyale.io/)
 - [Fishing Ton](https://fishington.io/)
+- [Warship Workshop](https://antgames.ai/play/warship-workshop/)
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/)
+- [Scarecrow Smasher](https://antgames.ai/play/scarecrow-smasher/)
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/)
 
 ## 4. Retro
 - [Art Class](https://artclass-eta.vercel.app/)
